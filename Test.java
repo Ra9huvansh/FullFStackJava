@@ -14,5 +14,15 @@ public class Test {
             System.out.println(entry.getKey());
             System.out.println(entry.getValue());
         }
+        // List, Map, Set, ImmutableList
+
+        // System.out.println(marks.get("rohit") > 10);
+        Optional<Integer> marksOfRohit = Optional.ofNullable(marks.get("rohit"));
+        System.out.println(marksOfRohit);
+        if(marksOfRohit.isPresent()){
+
+        }else{
+            System.out.println("I am not present");
+        }
     }
 }
